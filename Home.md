@@ -12,3 +12,7 @@
  - General [stepper motor](https://reprap.org/wiki/Stepper_motor) topic
  - [Stepper coil wiring](https://reprap.org/wiki/Stepper_wiring) diagram
  - [NEMA 17 stepper motor](https://reprap.org/wiki/NEMA_17_Stepper_motor) models
+
+## REV Smart Robot Servo Motor Documentation
+ - [REV Control Hub port pinout](https://docs.revrobotics.com/duo-control/control-system-overview/port-pinouts) reference
+ - [REV Smart Robot Servo](https://docs.revrobotics.com/duo-build/actuators/servos/smart-robot-servo) motor reference
