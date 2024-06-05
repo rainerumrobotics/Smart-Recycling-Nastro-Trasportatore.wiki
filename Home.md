@@ -16,3 +16,4 @@
 ## REV Smart Robot Servo Motor Documentation
  - [REV Control Hub port pinout](https://docs.revrobotics.com/duo-control/control-system-overview/port-pinouts) reference
  - [REV Smart Robot Servo](https://docs.revrobotics.com/duo-build/actuators/servos/smart-robot-servo) motor reference
+ - [RAMPS 1.4 Servo](https://www.youtube.com/watch?v=6uELnoxRtSs) video guide
